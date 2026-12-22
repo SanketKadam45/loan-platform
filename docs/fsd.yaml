@@ -1,0 +1,17 @@
+requirements:
+  - id: REQ-101
+    field: customer.credit_limit
+    rule: Standard customers may have a credit limit of at most 5000.
+    value: 5000
+  - id: REQ-102
+    field: customer.min_age
+    rule: Applicants must be at least 18 years old.
+    value: 18
+  - id: REQ-103
+    field: loan.interest_rate
+    rule: Base annual interest rate is 8.5 percent.
+    value: 8.5
+  - id: REQ-104
+    field: loan.max_tenure_months
+    rule: Loan tenure cannot exceed 60 months.
+    value: 60

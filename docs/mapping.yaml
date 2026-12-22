@@ -1,0 +1,10 @@
+mappings:
+  - target: customer.credit_limit
+    source: CRM.CREDIT_LMT
+    transform: cast_int
+  - target: loan.interest_rate
+    source: LOS.INT_RATE
+    transform: cast_float
+  - target: customer.min_age
+    source: CRM.AGE_MIN
+    transform: cast_int
